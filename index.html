@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Pricing Cards</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Plan</h1>
+        <p>Simple pricing for everyone</p>
+
+        <!-- Billing Toggle -->
+        <div class="billing-toggle">
+            <button id="monthlyBtn" class="active"
+                    aria-pressed="true">
+                Monthly
+            </button>
+
+            <button id="yearlyBtn" aria-pressed="false">
+                Yearly
+            </button>
+        </div>
+
+        <p class="discount">Save 20% with yearly billing</p>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <div class="card"
+                 data-monthly="199"
+                 data-yearly="159">
+
+                <h2>Basic</h2>
+                <h3 class="price">₹199<span>/month</span></h3>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>5 Projects</li>
+                    <li>10 GB Storage</li>
+                    <li>Email Support</li>
+                </ul>
+
+                <button class="plan-btn">Choose Basic</button>
+            </div>
+
+            <div class="card popular"
+                 data-monthly="499"
+                 data-yearly="399">
+
+                <span class="badge">Popular</span>
+
+                <h2>Pro</h2>
+                <h3 class="price">₹499<span>/month</span></h3>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>100 GB Storage</li>
+                    <li>Priority Support</li>
+                </ul>
+
+                <button class="plan-btn">Choose Pro</button>
+            </div>
+
+            <div class="card"
+                 data-monthly="999"
+                 data-yearly="799">
+
+                <span class="badge">Best Value</span>
+
+                <h2>Premium</h2>
+                <h3 class="price">₹999<span>/month</span></h3>
+                <p class="billing-note">Billed monthly</p>
+
+                <ul>
+                    <li>Unlimited Projects</li>
+                    <li>1 TB Storage</li>
+                    <li>24/7 Support</li>
+                </ul>
+
+                <button class="plan-btn">Choose Premium</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
